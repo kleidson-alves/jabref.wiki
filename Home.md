@@ -1,4 +1,5 @@
 
+# Tabela decisões/condições 
 
 | D | Condição| Situação para True | Situação para False|
 | :--: | :----: | :----:| :-----: |
@@ -19,7 +20,7 @@
 | 296 | c[pos + 1] == 'a' | c[pos + 1] == 'a' | c[pos + 1] != 'a' |
 | 300 | "ijoOlL".indexOf(c[pos]) >= 0 | "ijoOlL".indexOf(c[pos]) >= 0 | "ijoOlL".indexOf(c[pos]) < 0 |
 
-
+# Tabela de casos de testes elaborados
 
 | Caso de Teste | Entrada | Saída Esperada|
 | :--: | :----: | :----:| 
